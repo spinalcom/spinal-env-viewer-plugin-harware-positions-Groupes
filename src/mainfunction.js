@@ -1,5 +1,5 @@
 
-import { matchBIMandBMSGateways,FindBMSGateways,FindBimGateways, getFloorPos, gethardwarecontext, addPositionToNetwork, getequipments, getPositions, addEquipementsToPositon } from "./test";
+import { matchBIMandBMSGateways,FindBMSGateways,FindBimGateways, getFloorPos, gethardwarecontext, addPositionToNetwork, getequipments, getPositions } from "./test";
 import{AddGrpToPos}from "./findGroupDALI"
 
 
